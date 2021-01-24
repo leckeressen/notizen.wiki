@@ -1,6 +1,8 @@
 Achtung auch Nüsse können ranzig werden, dann werden sie schnell ungesund -
 Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren 
 
+-kleine Kraftstoffpakete im Porträt 
+
 ## Paranuss
 * reich an Selen (Spurenelement) gut für Zellschutz: 2-3 Nüsse pro Tag
 * Fettbombe :-)

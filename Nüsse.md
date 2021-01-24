@@ -26,7 +26,6 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 * Vitamine 
 * Eiweiß 
 * Ballaststoffe 
-* auch Haselnussöl
 
 ## Mandel 
 

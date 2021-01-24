@@ -1,7 +1,7 @@
 ## Algenöl
 * langkettiges Omega-3-Fett (Dha und Epa)
 * ethisch und ökologisch gut
-* Omega-3 aus Fisch kommt ursprünglich aus auch Algen
+* Omega-3 aus Fisch kommt ursprünglich aus auch Algen! - über die Nahrungskette landet die Alge im Fisch
 
 ##  Leinöl
 * reich an Omega-3

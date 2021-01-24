@@ -1,8 +1,9 @@
 ## Gut
 
-* Butterschmalz
+* Butter, Butterschmalz, Ghee
 * Kokosfett
 
 ## Schlecht
 
 * Sonnenblumenöl
+* Distelöl

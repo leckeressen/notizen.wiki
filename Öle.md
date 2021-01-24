@@ -26,10 +26,12 @@
 ## Weizenkeimöl 
 * reich an Vitamin E
 * Kombination mit Leinöl - Vitamin E schützt Omega-3 vor Oxidation 
+* glutenfrei!
+* Lecitin und Co-Enzym Q10
 
 ## Hanfsamenöl
 * reich an Vitamin E
-* Kombi mit Leinöl s. Weizenkeimöl 
+* Kombi mit Leinöl siehe Weizenkeimöl 
 
 ## Kokosöl 
 * lange haltbar
@@ -41,8 +43,18 @@
 ## Olivenöl
 * Achtung: Nativ extra vergine 
 * am besten kalt, nicht mehr als 175 Grad erhitzen
-* enthält sehr gute Kombi aus einfach-, mehrfach- und gesättigten Fettsäuren
+* enthält eine sehr gute Kombi aus einfach-, mehrfach- und gesättigten Fettsäuren
 * antioxidativ (schützt Zellen vor oxidativem Stress)
 * entzündungshemmend
+
+## Schwarzkümmelöl 
+* Heilöl
+* bitter, würzig im Geschmack
+* wertvolle ätherische Öle 
+* empfiehlt sich nur als Kur, nicht zum Dauereinsatz
+* antientzündlich, antiallergisch
+* lindert Verdauungsbeschwerden und Blähungen
+
+
 
 

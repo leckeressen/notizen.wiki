@@ -1,11 +1,16 @@
-Achtung auch Nüsse können ranzig werden, dann werden sie schnell ungesund 
+Achtung auch Nüsse können ranzig werden, dann werden sie schnell ungesund -
 Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren 
 
 ## Paranuss
-* reich an Selen: 2-3 Nüsse pro Tag
-* Fettbombe 
+* reich an Selen (Spurenelement) gut für Zellschutz: 2-3 Nüsse pro Tag
+* Fettbombe :-)
+* Ballaststofflieferant erster Güte
 
 ## Pecannuss
+* ungesättigte Fettsäuren 87% (62% einfach ungesättigt, 25% mehrfach ungesättigt)
+* Vitamine 
+* Ballaststoffe 
+* Antioxidantien
 
 ## Walnuss
 * ganz besonders gesund :-) 
@@ -29,6 +34,9 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 * die Königin der Nüsse
 * hoher Gehalt an ungesättigten Fettsäuren 
 * antioxidatives Vitamin E - resistent gegen Oxidation 
+
+## Pistazien 
+* 
 
 
 

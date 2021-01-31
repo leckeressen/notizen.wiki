@@ -26,3 +26,5 @@
 * hoher Gehalt an Kalzium
 * viel Eisen
 * viele Ballaststoffe 
+* länger haltbar als Leinsamen, nicht so empfindlich 
+* viel trinken, Samen Quellen auf

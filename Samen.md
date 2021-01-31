@@ -28,3 +28,19 @@
 * viele Ballaststoffe 
 * länger haltbar als Leinsamen, nicht so empfindlich 
 * viel trinken, Samen Quellen auf
+
+# Hanfsamen
+* sehr nährstoffreich 
+* essentielle Aminosäuren 
+* Rohe Hanfsamen gute Eiweißliferaten
+* sehr reich an Vitamin E
+* passen gut zu Smoothies, Salatdressings
+
+# Leinsamen
+* Omega-3-Fett
+* Proteine
+* Ballaststoffe 
+* reichlich Mineralien und Spurenelemente 
+* reich an Lignanen (Abwehrstoffe gegen Erkrankungen)
+* senken Bluthochdruck 
+* 

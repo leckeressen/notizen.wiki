@@ -15,7 +15,7 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 ## Paranuss
 * reich an Selen (Spurenelement) gut für Zellschutz: 2-3 Nüsse pro Tag
 * Schutz vor Freien Radikalen und Immunsystem, stimuliert körpereigene Entgiftung 
-* Selen wirkt als Quecksilber- Antagonist
+* Selen wirkt als Quecksilber- Antagonist, gut für Schilddrüsenfunktion, gut für Sport zur Muskelregeneration
 * Fettbombe :-) sehr gutes Fett-Profil
 * 71% mehrfach ungesättigten Fettsäuren 
 * Ballaststofflieferant erster Güte

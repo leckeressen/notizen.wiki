@@ -6,8 +6,10 @@
 * Senkung von schlechtem LDL-Cholesterin 
 * Raffinierte Nussöle haben Nährstoffe eingebüßt 
 
-Achtung auch Nüsse können ranzig werden, dann werden sie schnell ungesund -
+* Achtung auch Nüsse können ranzig werden, dann werden sie schnell ungesund -
 Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren 
+
+* naturbelassen ohne Salz sind sie am wertvollsten 
 
 
 ## Paranuss

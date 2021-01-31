@@ -43,4 +43,9 @@
 * reichlich Mineralien und Spurenelemente 
 * reich an Lignanen (Abwehrstoffe gegen Erkrankungen)
 * senken Bluthochdruck 
+* geschrotet oder gemahlen besser für Aufnahme im Körper
+
+# Kürbiskerne
+* viele Vitalstoffe 
+* 80% ungesättigte Fettsäuren 
 * 

@@ -43,8 +43,23 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 * kaltgepresstes Haselnussöl nie erhitzen
 
 ## Mandel 
+* gut sättigend aufgrund von viel Eiweiß und Ballaststoffen
+* 4 Mandeln ca. 1g Protein
+* viele Mineralien und Vitamine  
+* Immunstärkende Aminosäure
+* verbessert die Insulinsensivität der Zellen 
+* 54% Fett davon 86% ungesättigte Fettsäuren 21% Omega-6! Deshalb Mandeln ja, aber nicht übertrieben
+* ungeschält bleiben sie länger frisch, geschält 6 Monate haltbar 
+* gut auch Mandelmus für Shakes und Smoothies 
+* als Milchersatz auch gut Mandelmilch
 
 ## Cashewkerne 
+* Vitamine, Mineralstoffe und Spurenelemente 
+* Weniger fettreich als andere Nüsse 
+* 60% einfach ungesättigte Fettsäuren 16% mehrfach ungesättigte Fettsäuren 
+* reichlich Eiweiß 17g pro 100g
+* weniger Ballaststoffe
+* leicht verderblich  
 
 ## Macadamianuss
 * die Königin der Nüsse
@@ -57,6 +72,16 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 * Ballaststoffe, Mineralien, Spurenelemente 
 * Immunstärkendes Kraftpaket 
 * Vitamin C und Zink
+
+# Sonnenblumenkerne
+* 85% ungesättigte Fettsäuren davon 20% einfach ungesättigt 66% mehrfach ungesättigt
+* viele Ballaststoffe 
+* Spurenelemente
+* Mineralien 
+* enthält relativ viel Omega-6, dass mit Omega-3 ausbalanciert werden sollte
+
+# Sonnenblumenöl
+* kaltgepresst
 
 
 

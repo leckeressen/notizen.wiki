@@ -22,6 +22,7 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 
 ## Pecannuss
 * ungesättigte Fettsäuren 87% (62% einfach ungesättigt, 25% mehrfach ungesättigt)
+* senken schlechtes LDL-Cholesterin 
 * Vitamine 
 * Ballaststoffe 
 * Antioxidantien
@@ -52,7 +53,11 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 * Zellschutz gegen freie Radikale 
 
 ## Pistazien 
-* 
+* Schatztruhe an ungesättigten Fettsäuren (83%)
+* Ballaststoffe, Mineralien, Spurenelemente 
+* Immunstärkendes Kraftpaket 
+* Vitamin C und Zink
+
 
 
 

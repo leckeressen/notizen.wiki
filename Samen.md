@@ -48,4 +48,6 @@
 # Kürbiskerne
 * viele Vitalstoffe 
 * 80% ungesättigte Fettsäuren 
-* 
+* hochwertiges Eiweiß 
+* liefern Lysin, wichtige Aminosäure (wichtig für Immunabwehr)
+* gut für Blase und Prostata

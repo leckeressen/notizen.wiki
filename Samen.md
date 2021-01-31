@@ -12,6 +12,9 @@
 * leicht verwertbare Proteine  
 * hoher Gehalt an Ballaststoffen für gutes Darmmilieu
 
-# Sesamöl
+# dunkles Sesamöl
 * für kalte Küche
+
+# helles Sesamöl
+* zum Braten ok
 

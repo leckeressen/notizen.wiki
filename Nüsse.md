@@ -14,7 +14,10 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 
 ## Paranuss
 * reich an Selen (Spurenelement) gut für Zellschutz: 2-3 Nüsse pro Tag
-* Fettbombe :-)
+* Schutz vor Freien Radikalen und Immunsystem, stimuliert körpereigene Entgiftung 
+* Selen wirkt als Quecksilber- Antagonist
+* Fettbombe :-) sehr gutes Fett-Profil
+* 71% mehrfach ungesättigten Fettsäuren 
 * Ballaststofflieferant erster Güte
 
 ## Pecannuss
@@ -25,16 +28,18 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 
 ## Walnuss
 * ganz besonders gesund :-) 
-* reich an Omega-3 und Antioxidantien
-* mehrfach ungesättigte Fettsäuren  
-* Vitamine 
+* Omega-3 und Antioxidantien- Gehalt bei Walnüsse am höchsten
+* 86% mehrfach ungesättigte Fettsäuren  
 * Ballaststoffe 
+* Vitamine 
+
 
 ## Haselnuss
-* einfach ungesättigte Fettsäuren + mehrfach ungesättigte 
+* 78% einfach ungesättigte Fettsäuren + 14% mehrfach ungesättigte + 2% Stearinsäue
 * Vitamine 
-* Eiweiß 
+* Eiweiß 13g auf 100g
 * Ballaststoffe 
+* kaltgepresstes Haselnussöl nie erhitzen
 
 ## Mandel 
 
@@ -42,8 +47,9 @@ Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren
 
 ## Macadamianuss
 * die Königin der Nüsse
-* hoher Gehalt an ungesättigten Fettsäuren 
+* hoher Gehalt an einfach ungesättigten Fettsäuren, Ölsäure 50% 
 * antioxidatives Vitamin E - resistent gegen Oxidation 
+* Zellschutz gegen freie Radikale 
 
 ## Pistazien 
 * 

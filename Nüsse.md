@@ -1,10 +1,10 @@
--eine Handvoll an fünf und mehr Tagen die Woche
--reich an: Vitamin E, Selen, Zink, Kupfer, Folsäure, B-Vitamine, Eiweiß
--mehrfach ungesättigte Fettsäuren 
--Ballaststoffe 
--Schutz für Blutgefäße 
--Senkung von schlechtem LDL-Cholesterin 
--Raffinierte Nussöle haben Nährstoffe eingebüßt 
+*eine Handvoll an fünf und mehr Tagen die Woche
+*reich an: Vitamin E, Selen, Zink, Kupfer, Folsäure, B-Vitamine, Eiweiß
+*mehrfach ungesättigte Fettsäuren 
+*Ballaststoffe 
+*Schutz für Blutgefäße 
+*Senkung von schlechtem LDL-Cholesterin 
+*Raffinierte Nussöle haben Nährstoffe eingebüßt 
 
 Achtung auch Nüsse können ranzig werden, dann werden sie schnell ungesund -
 Nüsse im Kühlschrank im geschlossenen Behälter aufbewahren 

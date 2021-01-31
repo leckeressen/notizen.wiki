@@ -51,3 +51,11 @@
 * hochwertiges Eiweiß 
 * liefern Lysin, wichtige Aminosäure (wichtig für Immunabwehr)
 * gut für Blase und Prostata
+* antioxidative Pfanzenstoffe 
+
+# Kürbiskernöl
+* kaltgepresst
+* nicht erhitzen, anfällig für Oxidation 
+* nicht länger als drei Monate lagern! Kühl und dunkel lagern
+* gut für Suppen, Shakes oder Smoothies
+* zu Rohkost oder Salaten 

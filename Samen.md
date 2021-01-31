@@ -8,4 +8,10 @@
 * Sesamöl kalt verwenden, wegen der ungesättigten Fettsäuren 
 * zählt zu Kalziumreichsten Lebensmitteln der Erde!
 * 1 EL Sesam 80 mg Kalzium (besonders gut Bioverfügbarkeit im Körper im Gegensatz zu anderen Lebensmitteln)
+* Tageszufuhr 2-3 TL
 * leicht verwertbare Proteine  
+* hoher Gehalt an Ballaststoffen für gutes Darmmilieu
+
+# Sesamöl
+* für kalte Küche
+

@@ -7,7 +7,7 @@
 * 50% hochwertiges Fett davon 87% ungesättigte (50% einfach, 50% mehrfach)
 * Sesamöl kalt verwenden, wegen der ungesättigten Fettsäuren 
 * zählt zu Kalziumreichsten Lebensmitteln der Erde!
-* 1 EL Sesam 80 mg Kalzium (besonders gut Bioverfügbarkeit im Körper im Gegensatz zu anderen Lebensmitteln)- am besten gemahlen 
+* 1 EL Sesam 80 mg Kalzium (besonders gute Bioverfügbarkeit im Körper im Gegensatz zu anderen Lebensmitteln)- am besten gemahlen 
 * Tageszufuhr 2-3 TL
 * leicht verwertbare Proteine  
 * hoher Gehalt an Ballaststoffen für gutes Darmmilieu

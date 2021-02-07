@@ -9,6 +9,7 @@
 
 * Wichtig ist regelmäßiger Verzehr
 * Ballaststoffe langsam steigern, sonst gibts Bauchschmerzen ;)
+* wenn man nicht genug Ballaststoffe zu sich nimmt und schon am Anfang des Dickdarms alle „aufgegessen“ wurden, stürzen sich die Bakterien am Ende des Dickdarms auf unverdaute Proteine aus Fleisch, dann passiert das gleiche wie beim Gammelfleisch und die Gifte greifen den Darm an. Der meiste Darmkrebs sitzt deshalb am Ende des Dickdarms und es wurde zu viel Fleisch gegessen und zu wenig Ballaststoffe 
 
 Ballaststoffarm
 * Weißmehlprodukte

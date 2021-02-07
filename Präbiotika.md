@@ -7,3 +7,9 @@
 * Hülsenfrüchte 
 * resistente Stärke (mind. 12h nach dem Kochen abgekühlte Kartoffeln, Reis, Nudeln) - Stärke kristallisierte aus und wird verdauungsrobuster
 
+* Wichtig ist regelmäßiger Verzehr
+* Ballaststoffe langsam steigern, sonst gibts Bauchschmerzen ;)
+
+Ballaststoffarm
+* Weißmehlprodukte
+* Zucker ist Futter für die schlechten Bakterien!

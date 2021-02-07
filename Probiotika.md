@@ -6,3 +6,5 @@
 * Leinsamen, am besten geschrotet
 * Sauerteigbrot
 * Soja Sauce 
+
+* Achtung bei Lebensmitteln aus dem Supermarkt; Sauerkraut z.B. wird stark erhitzt und dann sterben alle Bakterien ab :(

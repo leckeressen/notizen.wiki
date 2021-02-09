@@ -10,6 +10,8 @@
 * Zusatz mit Dha und Epa aus Mikroalgen wichtig
 * in Kombi mit Weizenkeimöl o. Hanföl (Vitamin E) zum Schutz des Omega-3 vor Oxidation 
 
+## Leindotteröl
+
 ## Arganöl 
 
 ## Avocado-/öl 

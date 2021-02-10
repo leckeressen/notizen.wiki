@@ -1,3 +1,11 @@
+# Sonnenblumenkerne
+
+* 85% ungesättigte Fettsäuren davon 20% einfach ungesättigt 66% mehrfach ungesättigt
+* viele Ballaststoffe 
+* Spurenelemente
+* Mineralien 
+* enthält relativ viel Omega-6, dass mit Omega-3 ausbalanciert werden sollte
+
 # Schwarzer Sesam
 
 * zählt zu den ältesten Ölpflanzen

@@ -1,1 +1,7 @@
-Welcome to the notizen wiki!
+[Öle](Öle)
+
+[Bratfett](Bratfett) 
+
+[Nüsse](Nüsse )
+
+[Tricks](Tricks)

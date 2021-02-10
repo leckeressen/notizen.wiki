@@ -57,6 +57,8 @@
 * antientzündlich, antiallergisch
 * lindert Verdauungsbeschwerden und Blähungen
 
+# Sonnenblumenöl
+* kaltgepresst
 
 
 

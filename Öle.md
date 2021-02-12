@@ -12,7 +12,20 @@
 
 ## Leindotteröl
 
-## Arganöl 
+## Arganöl
+
+besonders lecker, aber kein Omega-3
+Hauptsächlich einfach ungesättigte Fettsäuren
+
+## Walnussöl
+
+Sehr lecker für Salat!
+
+Fettsäuren-Diagramm:
+09% gesättigte Fettsäuren
+17% einfach ungesättigte Fettsäuren
+62% zweifach ungesättigte Fettsäuren (Omega-6)
+12% dreifach ungesättigte Fettsäuren (Omega-3)
 
 ## Avocado-/öl 
 * einfach ungesättigte Fettsäuren 
@@ -57,7 +70,7 @@
 * antientzündlich, antiallergisch
 * lindert Verdauungsbeschwerden und Blähungen
 
-# Sonnenblumenöl
+## Sonnenblumenöl
 * kaltgepresst
 
 

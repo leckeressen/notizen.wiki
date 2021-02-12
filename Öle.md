@@ -38,7 +38,8 @@ Hauptsächlich einfach ungesättigte Fettsäuren
 
 ## Walnussöl
 
-Gut für Salata oder selbstgemachte Mayonaise
+* Gut für Salata oder selbstgemachte Mayonaise
+* haltbarkeit 9 - 12 Monate
 
 Fettsäuren-Diagramm:
 * 09% gesättigte Fettsäuren

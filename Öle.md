@@ -12,6 +12,12 @@
 
 ## Leindotteröl
 
+* 40% Omega-3. Gleiche Liga wie Leinöl
+* Aber länger haltbar: ca 9 Monate
+* und besserer Geschmack (erbsenartig)
+* Gut Für Quark, Salata und Gemüse
+* sogar sehr preiswert
+
 ## Arganöl
 
 besonders lecker, aber kein Omega-3
@@ -19,7 +25,7 @@ Hauptsächlich einfach ungesättigte Fettsäuren
 
 ## Walnussöl
 
-Sehr lecker für Salat!
+Gut für Salata oder selbstgemachte Mayonaise
 
 Fettsäuren-Diagramm:
 * 09% gesättigte Fettsäuren

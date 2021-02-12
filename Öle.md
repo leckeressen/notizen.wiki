@@ -18,6 +18,19 @@
 * Gut Für Quark, Salata und Gemüse
 * sogar sehr preiswert
 
+## Granatapfelkernöl
+
+* sehr lecker (delikatesse)
+* sehr teuer
+* haltbar 9-12 Monate
+* perfekt zum mischen mit Leinöl
+
+Wie kaum ein anderes pflanzliches Öl zeichnet sich Granatapfelkernöl durch einen hohen Gehalt an Phytosterinen aus. Das einzigartige Wirkungsspektrum des Granatapfelkernöles findet eine ideale Ergänzung durch Leinöl mit seinem hohen Gehalt an Alpha-Linolensäure. Das reichlich enthaltene Vitamin E unterstützt, die Zellen vor oxidativem Stress zu schützen.
+
+
+
+
+
 ## Arganöl
 
 besonders lecker, aber kein Omega-3

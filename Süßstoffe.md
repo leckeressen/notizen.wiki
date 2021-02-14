@@ -1,4 +1,4 @@
-# Zuckeraustauschstoffe 
+# Zuckeraustauschstoffe aus industrieller Herstellung
 * Xylit
 * Laktit
 * Isomalt

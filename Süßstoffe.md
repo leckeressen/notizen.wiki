@@ -1,5 +1,5 @@
 # Zuckeraustauschstoffe aus industrieller Herstellung
-* Xylit
+* Xylit (wirkt bei größeren Mengen abführend)
 * Laktit
 * Isomalt
 

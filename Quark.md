@@ -1,3 +1,5 @@
+Als Omega-3 Öl kann normales Leinöl verwendet werden, aber wesentlich (!) leckerer ist das von [Solling](https://www.oelmuehle-solling.de/dha-lein%C3%B6l-sanddorn.html)
+
 ## Kräuterquark
 
 Für Möhren, Stangensellerie, Kartoffeln, oder potato wedges

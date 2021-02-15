@@ -5,8 +5,10 @@ Wahnsinnig lecker!
 * 250g Magerquark
 * 3 EL Milch oder Wasser
 * 1-2 EL Omega-3 Öl
-* 1 EL Erdnussmus
-* 1-2 TL Weizenkeime
+* 1 EL Erdnuss- oder Mandelmus
+* 1-2 TL Weizenkeime oder geschrotete Leinsamen 
+
+* Topping: gehackte Walnüsse, Mandeln, Cashewkerne... :-)
 
 Ja Weizenkeime enthalten etwas Zucker, aber noch mehr Ballaststoffe.
 Und der hohe Vitamin-E gehalt wirkt sehr gut regulierend auf den Blutzucker.

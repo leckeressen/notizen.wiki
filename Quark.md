@@ -18,7 +18,6 @@ Wahnsinnig lecker!
 * 1-2 EL Omega-3 Öl
 * 1 EL Erdnuss- oder Mandelmus
 * 1-2 TL Weizenkeime oder geschrotete Leinsamen 
-
 * Topping: gehackte Walnüsse, Mandeln, Cashewkerne... :-)
 
 Ja Weizenkeime enthalten etwas Zucker, aber noch mehr Ballaststoffe.

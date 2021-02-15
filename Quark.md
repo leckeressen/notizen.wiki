@@ -7,7 +7,7 @@ Für Möhren, Stangensellerie, Kartoffeln, oder potato wedges
 * 250g Magerquark
 * 3 EL Milch oder Wasser
 * 2 EL Walnussöl oder ähnlich gut
-* 1 TL Ostmann Gewürz: Lecker für Kräuterquark alternativ frische oder TK-Kräuter
+* 1 TL Ostmann Gewürz: Lecker für Kräuterquark / alternativ frische oder TK-Kräuter
 
 ## Erdnuss-Quark
 

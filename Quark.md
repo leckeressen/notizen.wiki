@@ -1,5 +1,14 @@
 Als Omega-3 Öl kann normales Leinöl verwendet werden, aber wesentlich (!) leckerer ist das von [Solling](https://www.oelmuehle-solling.de/dha-lein%C3%B6l-sanddorn.html)
 
+## Kein Quark
+
+* 1 Dose Thunfisch
+* gehackte Kapern
+* etwas Knoblauch, Mühle ist einfacher
+* Öl
+
+Mit dem Öl muss ich noch experimentieren. Leinöl gehts so. Aber Olivenöl oder Kürbiskernöl wird vermutlich besser schmecken
+
 ## Kräuterquark
 
 Für Möhren, Stangensellerie, Kartoffeln, oder potato wedges

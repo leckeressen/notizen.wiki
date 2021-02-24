@@ -11,8 +11,6 @@ Als Omega-3 Öl kann normales Leinöl verwendet werden, aber wesentlich (!) leck
 
 Als Brotaufstrich oder als Dip zu Fleisch?
 
-250
-
 ## Kein Quark
 
 * 1 Dose Thunfisch

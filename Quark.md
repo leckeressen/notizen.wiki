@@ -1,5 +1,18 @@
 Als Omega-3 Öl kann normales Leinöl verwendet werden, aber wesentlich (!) leckerer ist das von [Solling](https://www.oelmuehle-solling.de/dha-lein%C3%B6l-sanddorn.html)
 
+## Curryquark (experimentel)
+
+* 250g Magerquark
+* 3-4 EL Milch oder Wasser
+* 1-2 EL Omega-3 Öl
+* mehr Currypulver
+* weniger Paprikapulver
+* Ananas oder Mango?
+
+Als Brotaufstrich oder als Dip zu Fleisch?
+
+250
+
 ## Kein Quark
 
 * 1 Dose Thunfisch

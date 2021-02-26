@@ -16,6 +16,8 @@
 
 [Präbiotika](Präbiotika)
 
+[Wurst](Wurst)
+
 [Probiotikia](Probiotika)
 
 [Samen](Samen)

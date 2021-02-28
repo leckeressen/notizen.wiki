@@ -29,8 +29,9 @@ Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Piz
 ## Zutaten
 
 * 2 rote Zwiebeln
+* 2 Knoblauchzehen 
 * 400 g Möhren
-* 2 EL Rapsöl
+* 2 EL Kokosfett
 * 150 g
 * rote Linsen
 * 4 EL Currypulver

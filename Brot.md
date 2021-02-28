@@ -1,4 +1,4 @@
-# Möhren-Eiweiß-Brot (Ernährungsdocs)
+# Möhren-Eiweiß-Brot (Ernährungs-Docs)
 
 ## Zutaten
 * 2 Möhren

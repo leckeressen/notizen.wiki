@@ -24,6 +24,25 @@ Für den Pizzaboden den Käse fein reiben, 70 g zum Bestreuen beiseitestellen. D
 
 Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Pizza-Gewürz (Oregano, Thymian) und Salz würzen. Die Tomate waschen und in dünne Scheiben schneiden, dabei den Stielansatz entfernen. Die Oliven halbieren. Das Basilikum waschen, trocken tupfen und die Blätter abzupfen.
 
+# Linsen Dal
+
+## Zutaten
+
+* 2 rote Zwiebeln
+* 400 g Möhren
+* 2 EL Rapsöl
+* 150 g
+* rote Linsen
+* 4 EL Currypulver
+* 800 ml
+* Gemüsebrühe
+* 800 ml Passierte Tomaten
+* Salz
+* 100 g Cashewkerne
+* 1 Bund Koriandergrün
+* Zitrone
+* Kreuzkümmel
+
 # Gulasch Rezept Brudi
 
 Bitte eintragen :-D

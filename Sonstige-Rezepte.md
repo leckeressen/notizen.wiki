@@ -22,6 +22,7 @@ Den Backofen auf 200 Grad Ober-/Unterhitze vorheizen. Ein Backblech mit Backpapi
 
 Für den Pizzaboden den Käse fein reiben, 70 g zum Bestreuen beiseitestellen. Den Quark mit den Eiern in einer Rührschüssel mit den Quirlen des Handrührgerats schaumig schlagen. Die übrigen 50 g Käse und die Haferkleie gründlich unterrühren. Die Käsemasse mit dem Salz würzen und auf dem Backblech gleichmäßig dünn zu einem Rechteck verteilen (dabei füllt die Masse das Blech nicht vollständig aus). Den Pizzaboden im Backofen (Mitte) circa 15 Minuten backen.
 
+Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Pizza-Gewürz (Oregano, Thymian) und Salz würzen. Die Tomate waschen und in dünne Scheiben schneiden, dabei den Stielansatz entfernen. Die Oliven halbieren. Das Basilikum waschen, trocken tupfen und die Blätter abzupfen.
 
 # Gulasch Rezept Brudi
 

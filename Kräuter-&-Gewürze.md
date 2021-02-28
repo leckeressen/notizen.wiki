@@ -50,3 +50,4 @@
 * Schlankmacher
 * antientzündlich u. antimikrobiell 
 * Stoffwechselanregend
+* unterdrückt Appetit 

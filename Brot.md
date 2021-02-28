@@ -4,7 +4,7 @@
 * 2 Möhren
 * 250 g Magerquark
 * 4 Eier
-* 150 g gemahlene Mandeln
+* 150 g gemahlene Mandeln (alternativ: 50g gem. Mandeln, 50g gehobelte Mandeln, 50g Kokosflocken)
 * 150 g ganze Leinsamen
 * 2 EL Sojamehl
 * 4 EL Schmelzflocken

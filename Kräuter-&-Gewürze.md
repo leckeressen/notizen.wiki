@@ -27,6 +27,8 @@
 # Kurkuma
 
 * Curcumin reduziert den Körperfettgehalt, gut für das Gewichtsmanagement
+* antientzündlich 
+* antioxidativ
 
 # Ginseng
 

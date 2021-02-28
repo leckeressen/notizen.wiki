@@ -2,6 +2,7 @@
 
 * Capsaicin dämpft den Hunger 
 * positiv für Fettverbrennung und Blutfettspiegel
+* Capsaicin steigert thermogenen Effekt im Körper (hitzesteigernde Substanz) - Abschmelzen des Fettdepots
 
 # Schwarzer Pfeffer 
 
@@ -17,3 +18,7 @@
 # Kardamom 
 
 * erzielt thermogene Effekte im Körper/ Stoffwechselaktivierung
+
+# Kumin
+
+* hilfreich für optimale Verdauung 

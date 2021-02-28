@@ -21,4 +21,14 @@
 
 # Kumin
 
-* hilfreich für optimale Verdauung 
+* hilfreich für optimale Verdauung und einen guten Energieverbrauch 
+* verbessert den Blutzuckerspiegel 
+
+# Kurkuma
+
+* Curcumin reduziert den Körperfettgehalt, gut für das Gewichtsmanagement
+
+# Ginseng
+
+* Stoffwechselaktivierung durch roten Giseng; auch antiendzündlich
+* Panax-Ginseng besonders positiver Einfluss auf den Gewichtsverlust 

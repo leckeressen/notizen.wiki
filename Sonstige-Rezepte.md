@@ -8,7 +8,7 @@
 * 3 EL Haferkleie
 * ½ TL Salz
 
-# Zutaten Soße
+## Zutaten Soße
 
 * 1 EL Tomatenmark
 * 100 g passierte (aus der Dose) Tomaten

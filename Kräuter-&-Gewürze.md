@@ -32,3 +32,21 @@
 
 * Stoffwechselaktivierung durch roten Giseng; auch antiendzündlich
 * Panax-Ginseng besonders positiver Einfluss auf den Gewichtsverlust 
+
+# Senf
+
+* Steigerung der Stoffwechselrate um 25%
+* 1/2 TL Senfsamen pro Tag 
+
+# Löwenzahn 
+
+* Füllhorn an Vitalstoffen
+* Bitterstoffe Taraxacin und Taracerin fordern die Verdauung und Sättigung 
+* Antioxidantive Eigenschaften liefern Ballaststoffe wie Inulin, Betacarotin, Vitamine u. Mineralstoffe 
+* Leberentgiftung 
+
+# Ingwer
+
+* Schlankmacher
+* antientzündlich u. antimikrobiell 
+* Stoffwechselanregend

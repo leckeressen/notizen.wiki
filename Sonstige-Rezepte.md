@@ -1,12 +1,22 @@
 # Pizza Käse-Quark-Boden
 
-## Zutaten
+## Zutaten Boden
 
 * 120 g (am Stück, max. 45% Fett) Emmentaler
 * 150 g Quark (Fettstufe 20%)
 * 2 Eier
 * 3 EL Haferkleie
 * ½ TL Salz
+
+# Zutaten Soße
+
+* 1 EL Tomatenmark
+* 100 g passierte (aus der Dose) Tomaten
+* ½ TL Pizza-Gewürz
+* Salz
+* 1 mittelgroße (ca. 130 g) Tomate
+* 30 g schwarze, entsteinte Oliven
+* 2 Stängel Basilikum
 
 Den Backofen auf 200 Grad Ober-/Unterhitze vorheizen. Ein Backblech mit Backpapier auslegen. 
 

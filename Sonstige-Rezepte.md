@@ -1,4 +1,4 @@
-# Pizza Käse-Quark-Boden
+# Pizza (Ernährungs-Docs)
 
 ## Zutaten Boden
 

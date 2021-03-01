@@ -24,7 +24,7 @@ Für den Pizzaboden den Käse fein reiben, 70 g zum Bestreuen beiseitestellen. D
 
 Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Pizza-Gewürz (Oregano, Thymian) und Salz würzen. Die Tomate waschen und in dünne Scheiben schneiden, dabei den Stielansatz entfernen. Die Oliven halbieren. Das Basilikum waschen, trocken tupfen und die Blätter abzupfen.
 
-# Linsen Dal
+# Linsen Dal 
 
 ## Zutaten
 
@@ -43,6 +43,12 @@ Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Piz
 * Kreuzkümmel gem.
 * 1 Stück frischer Ingwer (ca. 2cm)
 * Klecks Schmand 
+
+Zwiebel schälen und fein würfeln. Möhren putzen, schälen und klein würfeln. Zwiebel in einem Topf im Öl andünsten. Möhren, Linsen und Curry dazugeben und 2 bis 3 Minuten mitdünsten. Brühe und Tomatensaft dazugießen, alles aufkochen und mit geschlossenem Deckel bei mittlerer Hitze etwa 20 Minuten köcheln lassen.
+
+Inzwischen die Cashewkerne grob hacken und in einer Pfanne ohne Fett hell rösten. Herausnehmen und abkühlen lassen. Den Koriander waschen, trocken schütteln, die Blätter abzupfen und grob hacken, mit den Cashewkernen mischen. 
+
+Nach dem Garen den Topf vom Herd nehmen, die Suppe mit dem Stabmixer fein pürieren und mit Salz würzen. Die Dal-Suppe in Schalen anrichten und mit dem Cashew-Koriander-Topping bestreut servieren. 
 
 # Gulasch
 

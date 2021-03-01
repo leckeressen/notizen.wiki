@@ -32,11 +32,9 @@ Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Piz
 * 2 Knoblauchzehen 
 * 400 g Möhren
 * 2 EL Kokosfett
-* 150 g
-* rote Linsen
+* 150 g rote Linsen
 * 4 EL Currypulver
-* 800 ml
-* Gemüsebrühe
+* 800 ml Gemüsebrühe
 * 800 ml Passierte Tomaten
 * Salz
 * 100 g Cashewkerne

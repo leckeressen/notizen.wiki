@@ -44,9 +44,9 @@ Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Piz
 * Zitrone
 * Kreuzkümmel
 
-# GulascH
+# Gulasch
 
-Zutaten
+## Zutaten
 
 * 2 kg Rindfleisch (Falsches Filet, Schaufelstück oder Bürgermeisterstück)
 * 1 kg Zwiebeln
@@ -59,9 +59,9 @@ Zutaten
 * 2 EL Paprikapulver
 * 1 l Fleischsuppe / Fond
 
-Zubereitung
+## Zubereitung
 
-!! 2 Stunden vorher Fleisch aus dem Kühlschrank !!
+**2 Stunden vorher Fleisch aus dem Kühlschrank**
 
 Zwiebeln in halbe Ringe schneiden
 

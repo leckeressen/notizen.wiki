@@ -36,11 +36,13 @@ Für den Belag das Tomatenmark mit den passierten Tomaten verrühren und mit Piz
 * 4 EL Currypulver
 * 800 ml Gemüsebrühe
 * 800 ml Passierte Tomaten
-* Salz
+* Salz, Pfeffer
 * 100 g Cashewkerne
 * 1 Bund Koriandergrün
-* Zitrone
-* Kreuzkümmel
+* 2-3 TL frisch gepresster Zitronensaft
+* Kreuzkümmel gem.
+* 1 Stück frischer Ingwer (ca. 2cm)
+* Klecks Schmand 
 
 # Gulasch
 

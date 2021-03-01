@@ -76,9 +76,9 @@ Fleisch schneiden
 Fleisch anbraten
 Geben Sie nicht das ganze Fleisch auf einmal in den Topf, da dann nicht alle Stücke gleichmäßig von allen Seiten braun angebraten werden können. Es würde zu viel Fleischsaft austreten und das Fleisch könnte zäh werden. Das fertig angebratene Fleisch stellen Sie zunächst beiseite.
 
-Zwiebeln zugeben und paar Minuten braten
+Zwiebeln dazugeben und ein paar Minuten braten
 
-Tomatenmark zugeben, etwas anrösten
+Tomatenmark dazugeben, etwas anrösten
 
 Mit etwas Rotwein ablöschen
 

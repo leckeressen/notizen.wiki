@@ -68,4 +68,12 @@ Zutaten (4 Personen)
 * 1 EL Meerrettich
 * 600 g Fischfilet
 * Salz
-Pfeffer
+* Pfeffer
+
+Möhren und Sellerie schälen, waschen, mit dem Sparschäler erst in Scheiben, dann in 1 cm breite Streifen schneiden. In dem Rapsöl andünsten, die Gemüsebrühe angießen und zugedeckt 5 Minuten dünsten. Den Lauch putzen, waschen, in Streifen schneiden und hinzufügen. Mit wenig Salz würzen. 
+
+Die Tomaten mit heißem Wasser überbrühen, abziehen, entkernen und in Würfel schneiden. Den Schnittlauch waschen und in Röllchen schneiden. Die Hälfte der Tomaten und des Schnittlauchs zum Gemüse geben. Die Sahne mit der Speisestärke verrühren und ebenfalls dazugeben, kurz aufkochen. Den Meerrettich untermischen.
+
+Das Fischfilet abspülen, trocken tupfen und in vier Stücke schneiden. 4 große Stücke Pergamentpapier ausbreiten und das Gemüse darauf verteilen. Mit den Fischfilets belegen, mit Salz und Pfeffer würzen und verschließen. Die Päckchen auf einem Backblech 15 Minuten bei 180-200 Grad im vorgeheizten Backofen garen.
+
+Die Säckchen kurz öffnen, mit den restlichen Tomaten und Schnittlauch bestreuen, wieder verschließen und servieren. 

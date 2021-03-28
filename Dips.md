@@ -1,8 +1,8 @@
 # Tomaten-Frischkäse-Dip
 
-**Zutaten
+Zutaten
 
-3 getrocknete Tomaten
+*3 getrocknete Tomaten
 200 g fettarmer Frischkäse
 100 g Quark
 2 TL Tomatenmark

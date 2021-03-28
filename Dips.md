@@ -46,5 +46,25 @@ Die Paprika in grobe Stücke schneiden. Die Walnüsse grob hacken. Paprika, Waln
 
 Die Semmelbrösel unterrühren und den Aufstrich mit Essig, Paprikapulver und Salz würzen. In ein sauberes Schraubglas füllen. Er hält sich gekühlt 3 bis 4 Tage frisch. Zum Servieren nach Belieben mit gehackten Walnüssen bestreuen. 
 
+# Brokkoli-Kresse-Dip
+
+* 125 g Brokkoli
+* Salz
+* 50 g Mandeln
+* 1 kleine Schalotte
+* 2 EL kalt gepresstes Olivenöl
+* 40 g Brunnenkresse
+* alternativ: Gartenkresse
+* aus der Mühle: Pfeffer
+
+Den Brokkoli putzen, waschen und in Röschen teilen, den Strunk schälen und grob würfeln. Brokkoliröschen und -strunk in kochendem Salzwasser etwa 3 Minuten garen. In ein Sieb abgießen, kalt abschrecken und abtropfen lassen. 
+
+Inzwischen die Mandeln in einer Schale mit kochendem Wasser übergießen und etwa 5 Minuten ziehen lassen. Dann in ein Sieb abgießen, kalt abschrecken und häuten. Schalotte schälen, fein würfeln und in einer Pfanne in 1 EL Öl bei mittlerer Hitze andünsten. Mandeln dazugeben und 2 bis 3 Minuten dünsten, vom Herd nehmen und beiseitelegen. 
+
+Kresse waschen, trocken tupfen, grobe Stiele entfernen und die Hälfte der Blätter grob hacken. Brokkoli, Mandel-Mix und gehackte Kresse mit dem übrigen Öl in einem hohen Rührbecher mit dem Stabmixer oder im Mixer fein pürieren. 
+
+Zum Servieren die übrige Kresse fein hacken und unterrühren, mit Salz und Pfeffer würzen, in ein sauberes Glas füllen und verschließen. Der Aufstrich hält sich gekühlt bis zu 2 Wochen. Dazu passt glutenfreies Brot. 
+
+
 
 

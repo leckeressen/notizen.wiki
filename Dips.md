@@ -1,6 +1,6 @@
 # Tomaten-Frischkäse-Dip
 
-## Zutaten
+**Zutaten
 
 3 getrocknete Tomaten
 200 g fettarmer Frischkäse

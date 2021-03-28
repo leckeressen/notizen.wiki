@@ -15,3 +15,5 @@ Zutaten
 
 Die getrockneten Tomaten fein hacken. Frischkäse und Quark mit dem Tomatenmark cremig rühren. Die Tomaten hinzufügen, mit den Kräutern vermengen und mit den Gewürzen abschmecken. 
 
+
+# Avocado-Feta-Dip

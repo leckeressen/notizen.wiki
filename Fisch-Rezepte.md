@@ -27,3 +27,26 @@ Die Fischfilets waschen und trocken tupfen, mit etwas Zitronensaft beträufeln u
 
 Inzwischen die saure Sahne mit Magerquark und Joghurt verrühren. Den Dill waschen und trocken tupfen, die Spitzen abzupfen und fein hacken. Den Dill unter die Sauerrahm-Mischung rühren, mit übrigem Zitronensaft, Salz, Pfeffer und Cayenne-Pfeffer würzen. 
 
+# Fischfilet in Senfsauce 
+
+Zutaten (2 Personen)
+
+* 2 (ohne Haut) Fischfilets
+* Zitronensaft
+* Salz
+* Pfeffer
+* 50 ml Weißwein
+* 50 ml Gemüsebrühe
+* 1 Möhre
+* 1/2 Stange Lauch
+* 75 g Sellerie
+* 1/2 EL Rapsöl
+* 1,5 EL saure Sahne
+* 1,5 EL Senf
+* Speisestärke alternativ: Kichererpsenmehl
+
+Die Fischfilets waschen, mit Zitronensaft beträufeln und mit Salz und Pfeffer würzen. In eine flache Auflaufform legen, den Weißwein angießen und zugedeckt im Backofen bei 180-200 Grad 10 Minuten garen. 
+
+Währenddessen Möhren und Sellerie waschen, schälen und in feine Streifen schneiden. Den Lauch putzen und der Länge nach halbieren, waschen und in Streifen schneiden. Alles in Rapsöl andünsten. Die Gemüsebrühe angießen und das Gemüse zugedeckt bissfest garen. 
+
+Die Auflaufform aus dem Ofen nehmen, die Filets herausheben und warm stellen. Den Fischsud zum Gemüse geben. Saure Sahne, Senf und Speisestärke gründlich verrühren, unter das Gemüse rühren und köcheln, bis es gebunden ist. Nach Geschmack 1 Prise Zucker hinzufügen. Den Fisch auf dem Gemüse anrichten. 

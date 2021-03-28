@@ -70,6 +70,8 @@ Zutaten (4 Personen)
 * Salz
 * Pfeffer
 
+Tip: mit Feta überbacken :)
+
 Möhren und Sellerie schälen, waschen, mit dem Sparschäler erst in Scheiben, dann in 1 cm breite Streifen schneiden. In dem Rapsöl andünsten, die Gemüsebrühe angießen und zugedeckt 5 Minuten dünsten. Den Lauch putzen, waschen, in Streifen schneiden und hinzufügen. Mit wenig Salz würzen. 
 
 Die Tomaten mit heißem Wasser überbrühen, abziehen, entkernen und in Würfel schneiden. Den Schnittlauch waschen und in Röllchen schneiden. Die Hälfte der Tomaten und des Schnittlauchs zum Gemüse geben. Die Sahne mit der Speisestärke verrühren und ebenfalls dazugeben, kurz aufkochen. Den Meerrettich untermischen.

@@ -50,3 +50,22 @@ Die Fischfilets waschen, mit Zitronensaft beträufeln und mit Salz und Pfeffer w
 Währenddessen Möhren und Sellerie waschen, schälen und in feine Streifen schneiden. Den Lauch putzen und der Länge nach halbieren, waschen und in Streifen schneiden. Alles in Rapsöl andünsten. Die Gemüsebrühe angießen und das Gemüse zugedeckt bissfest garen. 
 
 Die Auflaufform aus dem Ofen nehmen, die Filets herausheben und warm stellen. Den Fischsud zum Gemüse geben. Saure Sahne, Senf und Speisestärke gründlich verrühren, unter das Gemüse rühren und köcheln, bis es gebunden ist. Nach Geschmack 1 Prise Zucker hinzufügen. Den Fisch auf dem Gemüse anrichten. 
+
+# Fischfilet in Gemüsebett
+
+Zutaten (4 Personen)
+
+* 1 kleines Stück Sellerie
+* 2 mittelgroße Möhren
+* 1 EL Rapsöl
+* 250 ml Gemüsebrühe
+* 1 Stange Lauch
+* Salz
+* 2 Tomaten
+* ½ Bund Schnittlauch
+* 4-5 EL Sahne
+* 1 TL Speisestärke alternativ: Kichererpsenmehl
+* 1 EL Meerrettich
+* 600 g Fischfilet
+* Salz
+Pfeffer

@@ -2,14 +2,14 @@
 
 Zutaten
 
-*3 getrocknete Tomaten
-200 g fettarmer Frischkäse
-100 g Quark
-2 TL Tomatenmark
-Salz
-Pfeffer
-1-2 EL (TK) italienische Kräuter
-Zitrone
+* 3 getrocknete Tomaten
+* 200 g fettarmer Frischkäse
+* 100 g Quark
+* 2 TL Tomatenmark
+* Salz
+* Pfeffer
+* 1-2 EL (TK) italienische Kräuter
+* Zitrone
 
 (Ein Spritzer Zitrone rundet den Dip ab)
 

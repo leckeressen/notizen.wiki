@@ -35,7 +35,7 @@ Zutaten
 * 60 g Walnusskerne
 * 2 TL Tomatenmark
 * 1 EL kalt gepresstes  Olivenöl
-* 2 EL Vollkorn- Semmelbrösel
+* 2 EL Vollkorn- Semmelbrösel alternativ: gemahlene Mandeln
 * 2 TL Aceto balsamico
 * 0.5 TL rosenscharfes Paprikapulver
 * Salz
@@ -53,8 +53,7 @@ Die Semmelbrösel unterrühren und den Aufstrich mit Essig, Paprikapulver und Sa
 * 50 g Mandeln
 * 1 kleine Schalotte
 * 2 EL kalt gepresstes Olivenöl
-* 40 g Brunnenkresse
-* alternativ: Gartenkresse
+* 40 g Brunnenkresse alternativ: Gartenkresse
 * aus der Mühle: Pfeffer
 
 Den Brokkoli putzen, waschen und in Röschen teilen, den Strunk schälen und grob würfeln. Brokkoliröschen und -strunk in kochendem Salzwasser etwa 3 Minuten garen. In ein Sieb abgießen, kalt abschrecken und abtropfen lassen. 

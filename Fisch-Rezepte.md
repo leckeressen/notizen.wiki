@@ -79,3 +79,26 @@ Die Tomaten mit heißem Wasser überbrühen, abziehen, entkernen und in Würfel 
 Das Fischfilet abspülen, trocken tupfen und in vier Stücke schneiden. 4 große Stücke Pergamentpapier ausbreiten und das Gemüse darauf verteilen. Mit den Fischfilets belegen, mit Salz und Pfeffer würzen und verschließen. Die Päckchen auf einem Backblech 15 Minuten bei 180-200 Grad im vorgeheizten Backofen garen.
 
 Die Säckchen kurz öffnen, mit den restlichen Tomaten und Schnittlauch bestreuen, wieder verschließen und servieren. 
+
+# Lachs-Spinat-Rolle
+
+Zutaten (4 Personen)
+
+* 125 g tiefgekühlter Spinat
+* 4 Eier
+* 50 g (max. 30 Fett i.Tr.) geraspelter Käse
+* 250 g Räucherlachs
+* 200 g (max. 16% Fett) Kräuterfrischkäse
+* Salz
+* Pfeffer
+* 1 Zitrone
+* etwas geriebener Parmesan
+
+Den Spinat auftauen und gut ausdrücken. Die Eier schaumig schlagen. Spinat, Salz, Pfeffer und Raspelkäse mit der Eiermasse mischen. 
+
+Ein Backblech mit Backpapier auslegen und mit Parmesan bestreuen, die Spinat-Masse darauf verteilen. 10 Minuten bei 200 Grad backen und kalt werden lassen. Danach umdrehen, sodass die Füllung auf die Käseseite kommt. 
+
+Mit Kräuterfrischkäse bestreichen, darauf den Lachs verteilen und mit dem Zitronensaft beträufeln. Das Ganze fest einrollen, in Klarsichtfolie wickeln und mindestens 6 Stunden kühlen. Anschließend in beliebig dicke Scheiben schneiden. 
+
+
+

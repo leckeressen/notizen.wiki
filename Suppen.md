@@ -48,3 +48,33 @@ Den Brokkoli putzen und grob zerschneiden (alternativ: tiefgekühlten Brokkoli a
 Das Öl in einem Suppentopf erhitzen, Brokkoli, Zwiebel- und Knoblauchwürfel darin fünf Minuten dünsten. Brühe und Sahne dazugießen und aufkochen. Zugedeckt 15 Minuten köcheln lassen. Inzwischen die Petersilie waschen und fein hacken. 
 
 Die Suppe fein pürieren und mit Pfeffer, gehackter Petersilie und wenig Salz würzen. 
+
+# Gemüsesuppe 
+
+Zutaten (4 Personen)
+
+* 1 Möhre
+* 1 Stange Lauch
+* 1 kleiner Kohlrabi
+* 50 g Knollensellerie
+* ½ kleiner Weißkohl
+* 2 Zehen Knoblauch
+* 1 Zwiebel
+* 500 ml Gemüsebrühe
+* 5 Wacholderbeeren
+* 1 Lorbeerblatt
+* 2 EL Rapsöl
+* Pfeffer
+* Muskat
+* 2 EL Tiefkühl-Erbsen
+
+Das Gemüse putzen und waschen. Die Möhre in dünne Scheiben schneiden. Weiße und hellgrüne Teile des Lauchs in feine Ringe schneiden. Kohlrabi und Sellerie fein würfeln. Den Weißkohl in feine Streifen scheiden. Zwiebel und Knoblauchzehen abziehen und fein hacken. 
+
+Das Öl in einem Topf erhitzen. Zwiebel- und Knoblauchwürfel darin anschwitzen, das Gemüse - mit Ausnahme der Erbsen - dazugeben und unter Rühren 3 Minuten dünsten. 
+
+Die Gemüsebrühe angießen, Wacholderbeeren und Lorbeerblatt (verpackt in ein verschlossenes Leinensäckchen oder ein Tee-Ei) mit in den Topf geben. Die Suppe zum Kochen bringen und bei geringer Hitze ca. 5 Minuten garen. Das Gemüse sollte noch Biss haben. 
+
+Vom Herd nehmen, die Erbsen unterrühren und die Suppe im geschlossen Topf noch 2 Minuten ziehen lassen. Mit Salz, Pfeffer und Muskat abschmecken und servieren. 
+
+
+

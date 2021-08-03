@@ -1,24 +1,5 @@
 Als Omega-3 Öl kann normales Leinöl verwendet werden, aber wesentlich (!) leckerer ist das von [Solling](https://www.oelmuehle-solling.de/dha-lein%C3%B6l-sanddorn.html)
 
-## Curryquark (experimentel)
-
-* 250g Magerquark
-* 3-4 EL Milch oder Wasser
-* 1-2 EL Omega-3 Öl
-* mehr Currypulver
-* weniger Paprikapulver
-* Ananas oder Mango?
-
-Als Brotaufstrich oder als Dip zu Fleisch?
-
-## Kein Quark
-
-* 1 Dose Thunfisch
-* gehackte Kapern
-* etwas Knoblauch, Mühle ist einfacher
-* Öl
-
-Mit dem Öl muss ich noch experimentieren. Leinöl gehts so. Aber Olivenöl oder Kürbiskernöl wird vermutlich besser schmecken
 
 ## Kräuterquark
 
@@ -26,8 +7,10 @@ Für Möhren, Stangensellerie, Kartoffeln, oder potato wedges
 
 * 250g Magerquark
 * 3 EL Milch oder Wasser
-* 2 EL Walnussöl oder ähnlich gut
-* 1 TL Ostmann Gewürz: Lecker für Kräuterquark / alternativ frische oder TK-Kräuter
+* 2 EL gutes Öl
+* Knoblauch
+* Frischer Schnittlauch und Dill 
+* oder 1 TL Ostmann Gewürz: Lecker für Kräuterquark
 
 ## Erdnuss-Quark
 
